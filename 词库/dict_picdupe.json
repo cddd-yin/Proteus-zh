@@ -1,5 +1,4 @@
 [
- 
  {
   "context": "BlockEdit",
   "source": "*",
@@ -41654,7 +41653,7 @@
   "context": "ARES_Output",
   "source": "Producing CADCAM data for %s.",
   "comment": "",
-  "translation": "正在为%d生成CADCAM数据",
+  "translation": "正在为%s生成CADCAM数据",
   "hash": 123545150
  },
  {

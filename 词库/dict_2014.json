@@ -1,5 +1,4 @@
 [
- 
  {
   "context": "DLG: ARES\\LIB_NEWPKGPICK",
   "source": "0",
@@ -7422,7 +7421,7 @@
  },
  {
   "context": "RST: ARES\\Placer",
-  "source": "Trying '%s' at %d�.",
+  "source": "Trying '%s' at %d°.",
   "comment": "",
   "translation": "尝试'%s'处放置在\"%d\"",
   "hash": 22995598
@@ -7807,7 +7806,7 @@
  },
  {
   "context": "RST: ISIS\\PackageTool",
-  "source": "�P�An internal error occurred. We would be grateful if you would contact {L=mailto:info@labcenter.co.uk}Labcenter Electronics{L} quoting the following text:",
+  "source": "«P»An internal error occurred. We would be grateful if you would contact {L=mailto:info@labcenter.co.uk}Labcenter Electronics{L} quoting the following text:",
   "comment": "",
   "translation": "发生内部错误，我们真诚希望您可以与一下地址联系mailto:info@labcenter.co.uk}Labcenter Electronics并引用以下文字",
   "hash": 26992506
@@ -7891,7 +7890,7 @@
  },
  {
   "context": "DLG: ISIS\\sodlg2",
-  "source": "MOS source diffusion area (Metres�):\t[DEFAS]",
+  "source": "MOS source diffusion area (Metres²):\t[DEFAS]",
   "comment": "",
   "translation": "MOS源极扩散面积(平方米)[DEFAS]",
   "hash": 27949965
@@ -8276,7 +8275,7 @@
  },
  {
   "context": "DLG: CORE\\help_about",
-  "source": "� Labcenter Electronics 1989-2012.",
+  "source": "© Labcenter Electronics 1989-2012.",
   "comment": "",
   "translation": "(C) Labcenter Electronics 1989-2013",
   "hash": 30838334
@@ -8339,7 +8338,7 @@
  },
  {
   "context": "RST: ARES\\Placer",
-  "source": "�L�Board outline is not a closed path!\n\nARES needs to know what size your board is in order to determine valid component placements.\nYou specify the board dimensions by placing a 2D graphics path on the board edge layer\ncorresponding to the size of the board.",
+  "source": "«L»Board outline is not a closed path!\n\nARES needs to know what size your board is in order to determine valid component placements.\nYou specify the board dimensions by placing a 2D graphics path on the board edge layer\ncorresponding to the size of the board.",
   "comment": "",
   "translation": "电路板轮廓并不是封闭路径!\nARES需要知道板子的大小来决定有效元件放置\n由二维图形显示的特定的板子尺寸可以根据板子大小决定",
   "hash": 31454190
@@ -11447,7 +11446,7 @@
  },
  {
   "context": "RST: ARES\\tidy",
-  "source": "�L�Confirm ALIGN to %s.?\n\nThis offsets all the tagged objects such that the majority\nof the pads lie on the current snap grid.",
+  "source": "«L»Confirm ALIGN to %s.?\n\nThis offsets all the tagged objects such that the majority\nof the pads lie on the current snap grid.",
   "comment": "",
   "translation": "是否确定对齐到:%s?\n这抵消所有的标记对象,例如大多数这些放在在当前快速网络的电路板。",
   "hash": 54448206
@@ -11839,7 +11838,7 @@
  },
  {
   "context": "RST: ARES\\Place",
-  "source": "�L�Cannot find single closed path of tagged primitives for the pad boundary.\n\nA polygonal pad must be formed from a single path primitive, or from a closed loop\nof lines and bezier arcs whose endpoints are exactly co-incident.",
+  "source": "«L»Cannot find single closed path of tagged primitives for the pad boundary.\n\nA polygonal pad must be formed from a single path primitive, or from a closed loop\nof lines and bezier arcs whose endpoints are exactly co-incident.",
   "comment": "",
   "translation": "无法找到单一的封闭路径标识为焊盘的边界，一个多边形焊盘必须由单一的路径中形成，或者从选中的环形线区域内和终点完全一致的贝塞尔曲线",
   "hash": 57017806
@@ -12000,14 +11999,14 @@
  },
  {
   "context": "RST: ARES\\Place",
-  "source": "�L�A pad style with that name already exists!\nDo you wish to replace it?",
+  "source": "«L»A pad style with that name already exists!\nDo you wish to replace it?",
   "comment": "",
   "translation": "此命名的板样式已存在!是否替换它?",
   "hash": 58529647
  },
  {
   "context": "RST: ARES\\Route",
-  "source": "�L�A pad style with that name already exists!\nDo you wish to replace it?",
+  "source": "«L»A pad style with that name already exists!\nDo you wish to replace it?",
   "comment": "",
   "translation": "此命名的板样式已存在!\n是否替换它?",
   "hash": 58529647
@@ -12441,7 +12440,7 @@
  },
  {
   "context": "RST: ISIS\\PackageTool",
-  "source": "�L�Pin '%s' is already marked as swapped.\nThe same pin cannot be in two different groups of swapable pins.\n\nIt may be that you need to contain a single group of swappable pins that includes all the pins\nin the existing group and the group you are trying to create. For example, if A and B are already\nmarked as swappable and you are trying to create a new group containing B and C, then you probably\nneed to delete the existing group and create a new group containing A,B and C.",
+  "source": "«L»Pin '%s' is already marked as swapped.\nThe same pin cannot be in two different groups of swapable pins.\n\nIt may be that you need to contain a single group of swappable pins that includes all the pins\nin the existing group and the group you are trying to create. For example, if A and B are already\nmarked as swappable and you are trying to create a new group containing B and C, then you probably\nneed to delete the existing group and create a new group containing A,B and C.",
   "comment": "",
   "translation": "引脚'%s'标记为已交换 同样的引脚不能在两个不同的可交换的引脚组中。\n也许你需要包含一个单一的可切换的引脚组,它包括现有的所有的引脚的组和你正试图创建组。例如，如果A和B已经标记为可交换的，现在需要新建一个组来包括B和C，那可能就需要删除已存在的组并且新建一个同时包括A,B,C的组",
   "hash": 61643230
@@ -12833,7 +12832,7 @@
  },
  {
   "context": "RST: ISIS\\Command",
-  "source": "�L�Confirm Tidy Operation?\n\nThis operation will clear any components in the parts bin not currently\nplaced on the Schematic and remove any components outside the work area.",
+  "source": "«L»Confirm Tidy Operation?\n\nThis operation will clear any components in the parts bin not currently\nplaced on the Schematic and remove any components outside the work area.",
   "comment": "",
   "translation": "是否确定执行清理操作?\n此项操作将会将全部没有放置在原理图元件清除，并将它们移除出工作区域",
   "hash": 65523022
@@ -14436,7 +14435,7 @@
  },
  {
   "context": "RST: ISIS\\PackageTool",
-  "source": "�L�There are incompatibilities between the tagged components:",
+  "source": "«L»There are incompatibilities between the tagged components:",
   "comment": "",
   "translation": "标记的元件之间不兼容:",
   "hash": 76820986
@@ -15710,7 +15709,7 @@
  },
  {
   "context": "RST: ARES\\Place",
-  "source": "�L�Pad origin does not lie within the copper area.\nUse an ORIGIN marker to designate the pad origin.",
+  "source": "«L»Pad origin does not lie within the copper area.\nUse an ORIGIN marker to designate the pad origin.",
   "comment": "",
   "translation": "焊盘原点并不放置在覆铜区中 使用原点标记器来设定焊盘原点",
   "hash": 81727806
@@ -16697,7 +16696,7 @@
  },
  {
   "context": "RST: ARES\\File",
-  "source": "�L�Version mismatch - cannot load file format %d.%02d!\n\nIt is not possible to load a file from a newer version of Proteus back into an\nold version. You will need to update or upgrade your software to the latest version\nin order to load this file.\n",
+  "source": "«L»Version mismatch - cannot load file format %d.%02d!\n\nIt is not possible to load a file from a newer version of Proteus back into an\nold version. You will need to update or upgrade your software to the latest version\nin order to load this file.\n",
   "comment": "",
   "translation": "版本不符合，无法加载文件格式%d.%02d!无法在旧版本中加载新版本文件，你需要升级Proteus软件至最新版本已加载此文件",
   "hash": 87822362
@@ -18692,7 +18691,7 @@
  },
  {
   "context": "RST: ARES\\Library Tools",
-  "source": "�L�Replace package '%s' in disk library.\n\nThis will update the permanent version of this footprint with the one\nyou have just created/modified.",
+  "source": "«L»Replace package '%s' in disk library.\n\nThis will update the permanent version of this footprint with the one\nyou have just created/modified.",
   "comment": "",
   "translation": "在磁盘库中替换封装'%s'，这将会用你刚刚创建/修改的脚本更新到其恒定的版本",
   "hash": 95689550
@@ -19644,7 +19643,7 @@
  },
  {
   "context": "RST: ARES\\Command",
-  "source": "�L�Update all instances of package '%s'.\n\nThis will update all instances of the package on the current layout\nwith the version of the package currently in the library.",
+  "source": "«L»Update all instances of package '%s'.\n\nThis will update all instances of the package on the current layout\nwith the version of the package currently in the library.",
   "comment": "",
   "translation": "更新封装'%s'的所有实例.这将会用在封装库中的当前版本封装更新所有在设计中的实例.",
   "hash": 101729438
@@ -20057,7 +20056,7 @@
  },
  {
   "context": "RST: ARES\\Library Tools",
-  "source": "�L�Replace symbol '%s' in disk library.\n\nThis will update the permanent version of this symbol with the one\nyou have just created/modified.",
+  "source": "«L»Replace symbol '%s' in disk library.\n\nThis will update the permanent version of this symbol with the one\nyou have just created/modified.",
   "comment": "",
   "translation": "在磁盘库中替换符号'%s'，这将会用你刚刚创建/修改的符号更新到其恒定的版本",
   "hash": 103788526
@@ -20183,7 +20182,7 @@
  },
  {
   "context": "RST: ARES\\tidy",
-  "source": "�L�Confirm Global Clean Up?\n\nThis operation within ARES will clear any packages in the object selector\nthat are not placed on the layout and remove any part(s) which are completely\noutside the world area.",
+  "source": "«L»Confirm Global Clean Up?\n\nThis operation within ARES will clear any packages in the object selector\nthat are not placed on the layout and remove any part(s) which are completely\noutside the world area.",
   "comment": "",
   "translation": "是否确定全局清理 ?\n这一在ARES内的操作将会清除所有在对象选择器中，且没有放置在布局设计的封装",
   "hash": 104455038
@@ -20477,7 +20476,7 @@
  },
  {
   "context": "RST: ARES\\Gview",
-  "source": "�L�The Gerber Viewer has detected blind or buried drill holes which cannot be imported by the Gerber Import.\n\nThe resulting drill file import is therefore not an accurate representation of your board and\nshould you modify, save or perform a CADCAM output from the imported board the resulting output will be incorrect.\n",
+  "source": "«L»The Gerber Viewer has detected blind or buried drill holes which cannot be imported by the Gerber Import.\n\nThe resulting drill file import is therefore not an accurate representation of your board and\nshould you modify, save or perform a CADCAM output from the imported board the resulting output will be incorrect.\n",
   "comment": "",
   "translation": "Gerber观察器已检测到那些不能由Gerber输入的钻孔盲孔或是埋孔，由此产生的钻孔文件导入不是一个你的电路板的准确表示并且应该修改，保存或者运行那些从输入的电路板中不准确的CADCAM输出板.",
   "hash": 105885818
@@ -20498,7 +20497,7 @@
  },
  {
   "context": "RST: ISIS\\PackageTool",
-  "source": "�L�ISIS needs to place all the packaged device(s) in a single library,\npreferably the same library the device(s) were picked from (in order to\navoid duplicate parts).\n\nISIS cannot automatically determine the correct library because the\n%s",
+  "source": "«L»ISIS needs to place all the packaged device(s) in a single library,\npreferably the same library the device(s) were picked from (in order to\navoid duplicate parts).\n\nISIS cannot automatically determine the correct library because the\n%s",
   "comment": "",
   "translation": "ISIS需要把所有的封装设备放置在单一库内，最好是均选用相同的库设备(为了避免相同的零件)\nISIS无法自动决定当前库因为:%s",
   "hash": 105987155
@@ -20911,7 +20910,7 @@
  },
  {
   "context": "RST: ARES\\Command",
-  "source": "�L�Update all instances of symbol '%s'.This will update all instances of the symbol on the current layout\nwith the version of the symbol currently in the symbol library.",
+  "source": "«L»Update all instances of symbol '%s'.This will update all instances of the symbol on the current layout\nwith the version of the symbol currently in the symbol library.",
   "comment": "",
   "translation": "更新符号'%s'的所有实例.这将会用在符号库中的当前版本符号更新所有在设计中的实例.",
   "hash": 108021806
@@ -21051,7 +21050,7 @@
  },
  {
   "context": "RST: ARES\\File",
-  "source": "�L�Missing Style Information File.\n\nThis file (default.sty) should be located in the LIBRARY folder\nof your Proteus Installation. If you have moved your libraries you must\nconfigure ARES via the 'Set Library Path' command on the System Menu in order\nthat ARES can locate this file and your libraries.",
+  "source": "«L»Missing Style Information File.\n\nThis file (default.sty) should be located in the LIBRARY folder\nof your Proteus Installation. If you have moved your libraries you must\nconfigure ARES via the 'Set Library Path' command on the System Menu in order\nthat ARES can locate this file and your libraries.",
   "comment": "",
   "translation": "样式丢失信息文件。这种文件(默认样式)应该保存在Proteus安装目录下的库文件夹。如果你需要移动库，你必须通过系统目录下的“设定库路径”命令配置使ARES可以定位此文件和新的库",
   "hash": 108851486
@@ -21947,7 +21946,7 @@
  },
  {
   "context": "DLG: ISIS\\sodlg4",
-  "source": "Parameter measurement temperature (�C):\t[TNOM]",
+  "source": "Parameter measurement temperature (°C):\t[TNOM]",
   "comment": "",
   "translation": "参数测量温度(°C)：\t\t[TNOM]",
   "hash": 115280733
@@ -22817,7 +22816,7 @@
   "context": "RST: ARES\\Output",
   "source": "Producing CADCAM data for %s.",
   "comment": "",
-  "translation": "正在为%d生成CADCAM数据",
+  "translation": "正在为%s生成CADCAM数据",
   "hash": 123545150
  },
  {
@@ -23277,9 +23276,9 @@
  },
  {
   "context": "RST: ARES\\Gfxin",
-  "source": "�L�Cannot load file converter (Error=%08lXh):\n'%s'.\n\nThis converter should be located in the BIN folder of your\nProteus Installation.\n",
+  "source": "«L»Cannot load file converter (Error=%08lXh):\n'%s'.\n\nThis converter should be located in the BIN folder of your\nProteus Installation.\n",
   "comment": "",
-  "translation": "不能加载此文件转换器：s%.这类转换器应该位于Proteus安装目录下的BIN文件夹里。",
+  "translation": "不能加载此文件转换器（错误=%08lXh）：'%s'。这类转换器应该位于Proteus安装目录下的BIN文件夹里。",
   "hash": 126729226
  },
  {
@@ -24719,7 +24718,7 @@
  },
  {
   "context": "RST: ARES\\Zone",
-  "source": "�L�Relief style '%s' is wider than boundary style '%s'.This would mean that thermal reliefs would 'stick out'\nfrom the boundary and is therefore illegal.",
+  "source": "«L»Relief style '%s' is wider than boundary style '%s'.This would mean that thermal reliefs would 'stick out'\nfrom the boundary and is therefore illegal.",
   "comment": "",
   "translation": "散热样式'%s'比边界样式'%s'更宽。 这将会导致终端浮凸从边界中突出并且是非法的",
   "hash": 138428078
@@ -25608,14 +25607,14 @@
  },
  {
   "context": "DLG: ISIS\\sodlg4",
-  "source": "Operating temperature (�C):\t\t[TEMP]",
+  "source": "Operating temperature (°C):\t\t[TEMP]",
   "comment": "",
   "translation": "运行温度(°C)：\t\t\t[TEMP]",
   "hash": 145729197
  },
  {
   "context": "DLG: ISIS\\sodlg2",
-  "source": "MOS drain diffusion area (Metres�):\t[DEFAD]",
+  "source": "MOS drain diffusion area (Metres²):\t[DEFAD]",
   "comment": "",
   "translation": "MOS管漏极扩散面积(平方米)[DEFAD]",
   "hash": 145731661
@@ -25636,7 +25635,7 @@
  },
  {
   "context": "RST: ARES\\Merge",
-  "source": "�L�Polygon merge failure!\n\nThis error occurs where ARES is unable to recompute a polygonal zone boundary.\nNormally, deleting and replacing the zone will resolve the issue.",
+  "source": "«L»Polygon merge failure!\n\nThis error occurs where ARES is unable to recompute a polygonal zone boundary.\nNormally, deleting and replacing the zone will resolve the issue.",
   "comment": "",
   "translation": "多边形合并失败!\n此错误发生在ARES无法重新计算多边形区域边界时\n通常情况下，删除和替换此区域将会解决此问题",
   "hash": 145821038
@@ -26056,7 +26055,7 @@
  },
  {
   "context": "RST: LXLIB",
-  "source": "�L�Point at the preview and click your right mouse button for more previewing options.",
+  "source": "«L»Point at the preview and click your right mouse button for more previewing options.",
   "comment": "",
   "translation": "指向预览同时单击右键以获得更多预览选项.",
   "hash": 148033150
@@ -26756,7 +26755,7 @@
  },
  {
   "context": "RST: ISIS\\PackageTool",
-  "source": "�L�ISIS needs to place all the packaged device(s) in a single library,\npreferably the same library the device(s) were picked from (in order to\navoid duplicate parts). ISIS cannot automatically determine the correct library because:\n",
+  "source": "«L»ISIS needs to place all the packaged device(s) in a single library,\npreferably the same library the device(s) were picked from (in order to\navoid duplicate parts). ISIS cannot automatically determine the correct library because:\n",
   "comment": "",
   "translation": "ISIS需要把所有的封装设备放置在单一库内，最好是均选用相同的库设备(为了避免相同的元件)\nISIS无法自动决定当前库因为:",
   "hash": 153187866
@@ -29045,7 +29044,7 @@
  },
  {
   "context": "RST: ARES\\Zone",
-  "source": "�L�Self-intersecting polygons not allowed!\n\nThis normally happens where you are manually placing a zone and one\nvertex of the zone crosses another vertex creating two polygons.",
+  "source": "«L»Self-intersecting polygons not allowed!\n\nThis normally happens where you are manually placing a zone and one\nvertex of the zone crosses another vertex creating two polygons.",
   "comment": "",
   "translation": "自相交多边形是不允许的!\n这通常发生在当您手动放置铜区并且一个顶点的区域穿过另一个顶点以创建两个多边形。",
   "hash": 171119438
@@ -29465,7 +29464,7 @@
  },
  {
   "context": "RST: ARES\\Library Tools",
-  "source": "�L�Replace symbol '%s' in disk libraryThis will update the permanent version of this symbol with the one\nyou have just created/modified.",
+  "source": "«L»Replace symbol '%s' in disk libraryThis will update the permanent version of this symbol with the one\nyou have just created/modified.",
   "comment": "",
   "translation": "在磁盘库中替换符号'%s' 这将会用你刚刚创建/修改的脚本更新到其恒定的版本",
   "hash": 173603902
@@ -34806,7 +34805,7 @@
  },
  {
   "context": "RST: ARES\\Gview",
-  "source": "�L�An error has occured while loading drill file information and the load has been aborted.\n\nThe imported layout therefore does not contain an accurate representation of the drilling information\nspecified in the ARES design. You should not modify, save, or perform a CADCAM output on this file.\n",
+  "source": "«L»An error has occured while loading drill file information and the load has been aborted.\n\nThe imported layout therefore does not contain an accurate representation of the drilling information\nspecified in the ARES design. You should not modify, save, or perform a CADCAM output on this file.\n",
   "comment": "",
   "translation": "«L»在加载钻孔文件信息时发生一个错误，加载已经中止。\n导入的布版设计没有包含准确的钻孔信息。你不能在些之上修改，保存或者输出CADCAM件。",
   "hash": 199422618
@@ -34911,14 +34910,14 @@
  },
  {
   "context": "RST: ARES\\Gview",
-  "source": "�L�An error occured while loading the D-code information from the CADCAM files.\n\nThe imported layout therefore is not an accurate representation of the ARES layout and you should\nnot attempt to modify,save or create CADCAM output from this layout.\n",
+  "source": "«L»An error occured while loading the D-code information from the CADCAM files.\n\nThe imported layout therefore is not an accurate representation of the ARES layout and you should\nnot attempt to modify,save or create CADCAM output from this layout.\n",
   "comment": "",
   "translation": "«L»从计算机辅助设计制造(CADCAM)文件加载D代码信息时发生一个错误。\n导入的布版设计信息不完整，不能准确还原，你不能在此之上修改，保存或者输出CADCAM文件。",
   "hash": 200195834
  },
  {
   "context": "RST: ISIS\\PackageTool",
-  "source": "�L�Remember! The packaging tool dialogue form can be resized and clicking on\nthe ISIS icon the toolbar displays an option to save the window size.",
+  "source": "«L»Remember! The packaging tool dialogue form can be resized and clicking on\nthe ISIS icon the toolbar displays an option to save the window size.",
   "comment": "",
   "translation": "注意!可以调整封装工具对话框大小，可以点击ISIS图标的工具栏以显示保存窗口大小的一个选项。",
   "hash": 200548126
@@ -35324,7 +35323,7 @@
  },
  {
   "context": "RST: ISIS\\PackageTool",
-  "source": "�L�Packaging %s could not be saved because ",
+  "source": "«L»Packaging %s could not be saved because ",
   "comment": "",
   "translation": "封装%s无法保存因为",
   "hash": 203757760
@@ -35660,7 +35659,7 @@
  },
  {
   "context": "RST: ARES\\Command",
-  "source": "�L�Update all instances of symbol '%s'.\n\nThis will update all instances of the symbol on the current layout\nwith the version of the symbol currently in the symbol library.",
+  "source": "«L»Update all instances of symbol '%s'.\n\nThis will update all instances of the symbol on the current layout\nwith the version of the symbol currently in the symbol library.",
   "comment": "",
   "translation": "更新符号'%s'的所有实例.这将会用在符号库中的当前版本符号更新所有在设计中的实例.",
   "hash": 205411054
@@ -36220,7 +36219,7 @@
  },
  {
   "context": "RST: ISIS\\MakeDevice",
-  "source": "�L�The device cannot be made because of the following %d errors:",
+  "source": "«L»The device cannot be made because of the following %d errors:",
   "comment": "",
   "translation": "设备无法生成因为以下错误%d:",
   "hash": 209612202
@@ -36605,7 +36604,7 @@
  },
  {
   "context": "RST: ISIS\\PackageTool",
-  "source": "�L�There are some incompatibilities between the tagged components:",
+  "source": "«L»There are some incompatibilities between the tagged components:",
   "comment": "",
   "translation": "标记的一些元件之间不兼容性:",
   "hash": 211670890
@@ -36759,7 +36758,7 @@
  },
  {
   "context": "RST: ARES\\File",
-  "source": "�L�File '%s' is read only!\n\nYou may wish to save the currently modified version of the file\nunder a different name and/or adjust the access permissions for the file.",
+  "source": "«L»File '%s' is read only!\n\nYou may wish to save the currently modified version of the file\nunder a different name and/or adjust the access permissions for the file.",
   "comment": "",
   "translation": "文件'%s'是只读文件!\n你可以将当前被修改的文件保存为另一名字并/或者调整其访问权限",
   "hash": 212000110
@@ -37767,7 +37766,7 @@
  },
  {
   "context": "HomePage",
-  "source": "� Labcenter Electronics %1-%2",
+  "source": "© Labcenter Electronics %1-%2",
   "comment": "",
   "translation": "(C) Labcenter Electronics %1-%2\n中文版由广州市风标电子技术有限公司提供",
   "hash": 220681010
@@ -38040,7 +38039,7 @@
  },
  {
   "context": "RST: ARES\\Gview",
-  "source": "�L�No Drilling information will be loaded. \n\nYou must load an Excellon Drill file when performing tiling. You should not perform CADCAM output\nfor this panel unless you are confident that no drilling information is required.\n",
+  "source": "«L»No Drilling information will be loaded. \n\nYou must load an Excellon Drill file when performing tiling. You should not perform CADCAM output\nfor this panel unless you are confident that no drilling information is required.\n",
   "comment": "",
   "translation": "没有钻孔信息将会被加载\n你必须在运行前加载Excellon钻孔文件，你不应该为此板运行CADCAM输出除非确定没有钻孔信息需求",
   "hash": 223246682
@@ -38789,14 +38788,14 @@
  },
  {
   "context": "RST: ARES\\Command",
-  "source": "�L�Update all instances of package '%s'.This will update all instances of the package on the current layout\nwith the version of the package currently in the library.",
+  "source": "«L»Update all instances of package '%s'.This will update all instances of the package on the current layout\nwith the version of the package currently in the library.",
   "comment": "",
   "translation": "更新封装'%s'的所有实例.这将会用在封装库中的当前版本封装更新所有在设计中的实例.",
   "hash": 230671822
  },
  {
   "context": "RST: ARES\\Block",
-  "source": "�L�Copy %d is outside work area.\n\nYou must allow room for all pads to be replicated within\nthe boundaries of the world area (blue box).\nShould it be necessary you can change the size of the work area\nusing the Board Properties command on the Technology menu.\n",
+  "source": "«L»Copy %d is outside work area.\n\nYou must allow room for all pads to be replicated within\nthe boundaries of the world area (blue box).\nShould it be necessary you can change the size of the work area\nusing the Board Properties command on the Technology menu.\n",
   "comment": "",
   "translation": "无法在工作区域外复制%d.\n你必须留出足够空间用于将全部板放置在工作区域边界内(蓝色框)\n如果必要的话，你可以通过工艺菜单下的属性命令来改变工作区域的大小.",
   "hash": 230774970
@@ -39895,7 +39894,7 @@
  },
  {
   "context": "RST: ARES\\Netlist",
-  "source": "�L�Delete netlist information?\n\nIf you do this ARES will have no knowledge of connectivity issues and\nwill not be able to warn you of any connectivity violations.\n",
+  "source": "«L»Delete netlist information?\n\nIf you do this ARES will have no knowledge of connectivity issues and\nwill not be able to warn you of any connectivity violations.\n",
   "comment": "",
   "translation": "«L»是否删除网络表信息?\n如果进行此操作，ARES将无法获知连接信息，并且无法在发生连接错误时发出警告。",
   "hash": 239103434
@@ -40791,7 +40790,7 @@
  },
  {
   "context": "RST: ARES\\Overlay",
-  "source": "�L�Nothing to output!\n\nYou should specify an Output Area prior to using this command.",
+  "source": "«L»Nothing to output!\n\nYou should specify an Output Area prior to using this command.",
   "comment": "",
   "translation": "没有输出对象!\n请指定输出区域以优先使用此命令",
   "hash": 245835982
@@ -42562,7 +42561,7 @@
  },
  {
   "context": "RST: ARES\\Ratsnest",
-  "source": "�L�Cannot delete connections specified in the netlist!\n\nShould you wish to delete this connection you should correct\nthe connectivity in ISIS and then netlist back through to ARES.",
+  "source": "«L»Cannot delete connections specified in the netlist!\n\nShould you wish to delete this connection you should correct\nthe connectivity in ISIS and then netlist back through to ARES.",
   "comment": "",
   "translation": "无法删除网络表中特定的连接!\n如果您希望删除此连接，可是先在ISIS中修改原理图，并返回到ARES的网络表中",
   "hash": 260305742
@@ -43178,7 +43177,7 @@
  },
  {
   "context": "RST: ARES\\Place",
-  "source": "�L�You cannot use a padstyle within a padstack where the name of the style is the same\nas the name of the padstack.\n\nTo resolve this either rename the padstack or create another pad style with a different name\nwhich you can then use within the padstack.",
+  "source": "«L»You cannot use a padstyle within a padstack where the name of the style is the same\nas the name of the padstack.\n\nTo resolve this either rename the padstack or create another pad style with a different name\nwhich you can then use within the padstack.",
   "comment": "",
   "translation": "你不能使用焊盘堆栈中一个与其他焊盘样式相同的的焊盘样式。为了解决此问题，你可以重命名焊盘堆栈或者创建另一个不同名的，可以在焊盘堆栈中使用的的焊盘样式",
   "hash": 265485326
