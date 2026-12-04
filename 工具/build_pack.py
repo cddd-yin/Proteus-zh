@@ -56,7 +56,7 @@ def is_noise(source):
     return False
 
 
-# 已知错误翻译修正（优先于一切来源）
+# 已知误译的基础修正，词库 overrides 仍可覆盖。
 BAD_FIXES = [
     {'contexts': ['ARES_Stackup', 'StackupLayers'], 'source': 'plane', 'translation': '平面层'},
     {'contexts': ['DrillTable'], 'source': 'Pad', 'translation': '焊盘'},
@@ -108,12 +108,10 @@ def main():
         put(e, 'picdupe')
     for e in d14:
         put(e, '2014')          # 2014 覆盖 picdupe
-    for f in BAD_FIXES:
-        put(f, 'ours', do_filter=False)
-    for o in overrides:
-        ctxs = o.get('contexts') or [o.get('context') or '']
-        for c in ctxs:
-            put({'context': c, 'source': o['source'], 'translation': o['translation']}, 'ours', do_filter=False)
+    for entry in BAD_FIXES + overrides:
+        contexts = entry.get('contexts') or [entry.get('context') or '']
+        for context in contexts:
+            put({**entry, 'context': context}, 'ours', do_filter=False)
 
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
     os.makedirs(os.path.dirname(args.report), exist_ok=True)
