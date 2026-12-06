@@ -121,5 +121,20 @@ class BuildPackTest(unittest.TestCase):
                              hashlib.sha256(rebuilt.read_bytes()).hexdigest(),
                              'The shipped QM needs to be rebuilt after a wordbank change.')
 
+    def test_shipped_qm_preserves_alert_buttons_and_clean_ampersands(self):
+        package = Path(__file__).resolve().parents[1] / '成品' / 'proteus_zh_CN.qm'
+        broken_buttons = []
+        broken_amps = []
+        for entry in QmFile(package).entries():
+            src, tr = entry['source'], entry['translation']
+            if not src or not tr:
+                continue
+            if '\\' in src and ('&' in src or '+' in src) and len(src) < 90 and src.count('\\') != tr.count('\\'):
+                broken_buttons.append((entry['context'], src, tr))
+            if '&' in src and ';' not in src and len(src) < 60 and ';' in tr:
+                broken_amps.append((entry['context'], src, tr))
+        self.assertFalse(broken_buttons[:8], f'Broken Alert button bars: {broken_buttons[:8]}')
+        self.assertFalse(broken_amps[:8], f'Broken HTML-ampersand semicolons: {broken_amps[:8]}')
+
 if __name__ == "__main__":
     unittest.main()
