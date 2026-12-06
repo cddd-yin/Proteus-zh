@@ -142,5 +142,9 @@
   {"contexts": ["ARES_Command"], "source": "Remove symbol '%s' from the selector?", "translation": "要从选择器中移除符号“%s”吗？"},
   {"contexts": ["INCLUDE::GraphicsDevices"], "source": "Unable to open file for Enhanced Metafile output:\n'%s'", "translation": "无法打开文件进行增强型图元文件输出：\n“%s”"},
   {"contexts": ["ISIS_File"], "source": "File '%s' is marked as read only and cannot be saved.\n\nYou may wish to either change the permissions on the file or save the currently modified file under a different name.", "translation": "文件“%s”标为只读，无法保存。\n\n可以修改文件权限，或将当前已修改的文件另存为其他名称。"},
-  {"contexts": ["ARES_Stackup"], "source": "Drill span '%s' - '%s' is used by one or more vias.\n\nAre you sure that you want to delete it?", "translation": "钻孔跨度 '%s' - '%s' 正被一个或多个过孔使用。\n\n确定要将其删除吗？"}
+  {"contexts": ["ARES_Stackup"], "source": "Drill span '%s' - '%s' is used by one or more vias.\n\nAre you sure that you want to delete it?", "translation": "钻孔跨度 '%s' - '%s' 正被一个或多个过孔使用。\n\n确定要将其删除吗？"},
+  {"contexts": ["Mech3dModel", "Visual3dsModel"], "source": "B&ack", "translation": "后视图(&A)"},
+  {"contexts": ["FLOWCHART::ChartEditor", "IOTBUILDER::PanelEditor", "PROJNOTES::ProjNotesMainWindowClass", "SystemTerminal", "TerminalWidget"], "source": "Paste", "translation": "粘贴"},
+  {"contexts": ["PROJNOTES::ProjNotesMainWindowClass"], "source": "Paste Special", "translation": "选择性粘贴"},
+  {"contexts": ["IMPORTER::PadsSettingsDialog"], "source": "Paste Mask", "translation": "助焊层（锡膏层）"}
 ]
