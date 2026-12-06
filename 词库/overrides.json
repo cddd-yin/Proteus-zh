@@ -146,5 +146,21 @@
   {"contexts": ["Mech3dModel", "Visual3dsModel"], "source": "B&ack", "translation": "后视图(&A)"},
   {"contexts": ["FLOWCHART::ChartEditor", "IOTBUILDER::PanelEditor", "PROJNOTES::ProjNotesMainWindowClass", "SystemTerminal", "TerminalWidget"], "source": "Paste", "translation": "粘贴"},
   {"contexts": ["PROJNOTES::ProjNotesMainWindowClass"], "source": "Paste Special", "translation": "选择性粘贴"},
-  {"contexts": ["IMPORTER::PadsSettingsDialog"], "source": "Paste Mask", "translation": "助焊层（锡膏层）"}
+  {"contexts": ["IMPORTER::PadsSettingsDialog"], "source": "Paste Mask", "translation": "助焊层（锡膏层）"},
+  {"contexts": ["RST: ISIS\\Command"], "source": "Remove unused devices from the selector?", "translation": "是否从选择器中移除未使用的器件？"},
+  {"contexts": ["RST: ISIS\\Command"], "source": "Remove unused symbols from the selector?", "translation": "是否从选择器中移除未使用的符号？"},
+  {"contexts": ["RST: ARES\\Cleanup", "ARES_Cleanup"], "source": "Tracking length reduced from %gin to %gin.", "translation": "走线长度从 %gin 缩短至 %gin。"},
+  {"contexts": ["CompilersDialog"], "source": "The following error occurred\n\t'%1'", "translation": "出现以下错误\n\t“%1”"},
+  {"contexts": ["NewProjectStartPages"], "source": "&nbsp;&nbsp;<b>Family</b>: %1\n", "translation": "&nbsp;&nbsp;<b>系列</b>：%1\n"},
+  {"contexts": ["NewProjectStartPages"], "source": "&nbsp;&nbsp;<b>Compiler</b>: %1\n", "translation": "&nbsp;&nbsp;<b>编译器</b>：%1\n"},
+  {"contexts": ["NewProjectStartPages"], "source": "&nbsp;&nbsp;<b>Device</b>: %1\n", "translation": "&nbsp;&nbsp;<b>器件</b>：%1\n"},
+  {"contexts": ["DemoEvaluation"], "source": "Cannot enable simulation for your evaluation of Proteus Design Suite.\nError: %1.", "translation": "无法在 Proteus Design Suite 评估版中启用仿真。\n错误：%1。"},
+  {"contexts": ["DemoEvaluation"], "source": "Proteus Evaluation cannot open the project.\nReason: %1.", "translation": "Proteus 评估版无法打开该工程。\n原因：%1。"},
+  {"contexts": ["LibmanWindow"], "source": "Failed in obtaining the version control system version for %1 parts.\n\tFirst error: %2.\n\n", "translation": "无法获取 %1 个元件的版本控制系统版本。\n\t首个错误：%2。\n\n"},
+  {"contexts": ["INCLUDE::Lx::Dialog"], "source": "The requested argument type (%1) does not match the supplied type (%2).\nArgument position: %3.", "translation": "请求的参数类型（%1）与提供的类型（%2）不匹配。\n参数位置：%3。"},
+  {"contexts": ["NetSelector"], "source": "\t%1 %2 T ", "translation": "\t%1 %2 测试点 "},
+  {"contexts": ["Package"], "source": "%1 %2 Pad style in library is different to local pad style: %3", "translation": "%1 %2 库中的焊盘样式与本地焊盘样式不同：%3"},
+  {"contexts": ["Package"], "source": "%1 %2 Pad styles in library are different to local pad styles: ", "translation": "%1 %2 库中的焊盘样式与本地焊盘样式不同："},
+  {"contexts": ["Package"], "source": "%1 %2 Trace style in library is different to local trace style: %3", "translation": "%1 %2 库中的走线样式与本地走线样式不同：%3"},
+  {"contexts": ["Package"], "source": "%1 %2 Trace styles in library are different to local trace styles: ", "translation": "%1 %2 库中的走线样式与本地走线样式不同："}
 ]
