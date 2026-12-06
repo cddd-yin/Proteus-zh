@@ -354,5 +354,18 @@
   {"contexts": ["NewPadStack"], "source": "Initial &Style:", "translation": "初始样式(&S)："},
   {"contexts": ["GotoPin"], "source": "Component &ID-Pin:", "translation": "元器件 ID-引脚(&I)："},
   {"contexts": ["CfgFilter"], "source": "Selection & Editing Mode", "translation": "选择与编辑模式"},
-  {"contexts": ["MakeDeviceData"], "source": "Device Data Sheet & Help File", "translation": "器件数据手册与帮助文件"}
+  {"contexts": ["MakeDeviceData"], "source": "Device Data Sheet & Help File", "translation": "器件数据手册与帮助文件"},
+  {"contexts": ["RST: LIBMAN"], "source": "&Yes\\+&No\\&Stop\\&All", "translation": "是(&Y)\\+否(&N)\\停止(&S)\\全部(&A)"},
+  {"contexts": ["RST: LXLIB"], "source": "&Ignore && Print\\+&Cancel", "translation": "忽略并打印(&I)\\+取消(&C)"},
+  {"contexts": ["INCLUDE::Printing"], "source": "&Ignore && Print\\+&Cancel", "translation": "忽略并打印(&I)\\+取消(&C)"},
+  {"contexts": ["INCLUDE::Alert"], "source": "&Yes\\&No\\+&Cancel", "translation": "是(&Y)\\否(&N)\\+取消(&C)"},
+  {"contexts": ["INCLUDE::Alert"], "source": "+&OK\\-&Cancel", "translation": "+确定(&O)\\-取消(&C)"},
+  {"contexts": ["ISIS_Place"], "source": "+&Replace\\&New\\&Cancel", "translation": "+替换(&R)\\新建(&N)\\取消(&C)"},
+  {"contexts": ["StackupSpans"], "source": "Create from &Cores", "translation": "从芯板创建(&C)"},
+  {"contexts": ["StackupSpans"], "source": "Create from &Vias", "translation": "从过孔创建(&V)"},
+  {"contexts": ["EditReplicate", "EditReplicateRadial"], "source": "No. of Co&pies:", "translation": "复制份数(&P)："},
+  {"contexts": ["AresCmds::TechnologyCmds"], "source": "Set layer pairs for spacebar & autovia.", "translation": "为空格键与自动过孔设置层对。"},
+  {"contexts": ["CadCamOutput", "IdfOutput"], "source": "Bitmap/Font Rasteri&zer:", "translation": "位图/字体栅格化器(&Z)："},
+  {"contexts": ["EditBodyPinsConfig"], "source": "PD - Pull-&down", "translation": "PD - 下拉(&D)"},
+  {"contexts": ["EditBodyPinsConfig"], "source": "PU - Pull-&up", "translation": "PU - 上拉(&U)"}
 ]
