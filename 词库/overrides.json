@@ -210,5 +210,22 @@
   {"contexts": ["EditLayerCopy"], "source": "&Tracks?", "translation": "走线(&T)？"},
   {"contexts": ["TagConnectionDialog"], "source": "Tag Track Connections", "translation": "标记走线连接"},
   {"contexts": ["GraphAddTrace", "GraphEditAtf"], "source": "&Trace Type:", "translation": "曲线类型(&T)："},
-  {"contexts": ["GraphEditAtf"], "source": "Add Transient Trace", "translation": "添加瞬态曲线"}
+  {"contexts": ["GraphEditAtf"], "source": "Add Transient Trace", "translation": "添加瞬态曲线"},
+  {"contexts": ["DrillTable"], "source": "Pad", "translation": "焊盘"},
+  {"contexts": ["DRC_Report", "DrmRule"], "source": "Pad-Pad", "translation": "焊盘-焊盘"},
+  {"contexts": ["DrmRuleEdit"], "source": "&Pad - Pad Clearance:", "translation": "焊盘-焊盘间距(&P)："},
+  {"contexts": ["NewPadStyle"], "source": "Pad Style", "translation": "焊盘样式"},
+  {"contexts": ["MigrationCopyFilesPageClass", "MigrationSummaryPageClass"], "source": "Pad Styles", "translation": "焊盘样式"},
+  {"contexts": ["CfgFilter"], "source": "Pad Placement Mode", "translation": "焊盘放置模式"},
+  {"contexts": ["ARES::BlockAlign", "BlockDistribute"], "source": "Pad Bounds", "translation": "焊盘边界"},
+  {"contexts": ["ZoneEdit"], "source": "&Pad Hole Shape:", "translation": "焊盘孔形状(&P)："},
+  {"contexts": ["CfgTdrop"], "source": "&Include undrilled pads.", "translation": "包含未钻孔焊盘(&I)。"},
+  {"contexts": ["PROJNOTES::ProjNotesEdit"], "source": "Pad and Via Drill Table", "translation": "焊盘与过孔钻孔表"},
+  {"contexts": ["PROJNOTES::ProjNotesEdit"], "source": "Fiducial Pads", "translation": "基准焊盘（Mark点）"},
+  {"contexts": ["EditNfPads"], "source": "Non-Functional Pads", "translation": "非功能性焊盘"},
+  {"contexts": ["ViaInspector"], "source": "Non-functional pad anular ring stripping", "translation": "非功能性焊盘削盘"},
+  {"contexts": ["ViaInspector"], "source": "Change the Non-Functional Pad stripping", "translation": "更改非功能性焊盘削盘"},
+  {"contexts": ["DrmDefaults"], "source": "Minimum dimension of pad shape:", "translation": "焊盘图形最小尺寸："},
+  {"contexts": ["CMD: Gerber Viewer Miscellaneous Commands", "CMD: PCB Window Miscellaneous Commands"], "source": "Create new dual-in-line (DIL) pad style.", "translation": "创建新的双列直插式（DIL）焊盘样式。"},
+  {"contexts": ["IMPORTER::EDIF2ProjectImporter"], "source": "Failed to place root cell '%1'", "translation": "未能放置根单元“%1”"}
 ]
